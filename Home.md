@@ -1,5 +1,5 @@
 Welcome to the Assignment-1 wiki!
-Welcome to the Assignment-1 wiki!
+
 # ขั้นตอนการติดตั้ง Jenkins ที่สามารถ รันไฟล์ .py และ automate test ผ่าน robot framework ได้
 
 เริ่มจาก Download ไฟล์สำหรับเริ่ม Service Jenkins ก่อนที่ [Jenkins](https://jenkins.io/download/) 
